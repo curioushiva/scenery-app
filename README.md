@@ -66,8 +66,8 @@ Scenery is a modern entertainment discovery platform that helps users explore mo
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/curioushiva/Scenery-App.git
-cd Scenery-App
+git clone https://github.com/curioushiva/scenery-app.git
+cd scenery-app
 ```
 
 2. **Install dependencies**
@@ -105,7 +105,7 @@ npm run build
 
 Scenery app uses a dedicated backend to securely handle media, image, AI, and location requests while keeping API credentials private. Clone and configure the backend before setting up the frontend.
 
-- **[Scenery Backend](https://github.com/curioushiva/Scenery-Backend)**
+- **[Scenery Backend](https://github.com/curioushiva/scenery-backend)**
 
 <hr style="height:3px; border:none; background-color:#3D444D;">
 
